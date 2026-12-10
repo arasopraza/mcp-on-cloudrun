@@ -165,11 +165,14 @@ cat > ~/.gemini/antigravity-cli/mcp_config.json << EOF
 EOF
 ```
 
-Start Antigravity CLI. It comes pre-installed in Cloud Shell.
+Start Antigravity CLI from your home folder. It comes pre-installed in Cloud Shell.
 
 ```bash
+cd ~
 agy
 ```
+
+> **Why `cd ~`?** If you start `agy` inside `~/mcp-on-cloudrun`, the agent can see `server.py` and may answer by reading the file directly instead of calling your server. You would get the right answer without testing anything.
 
 1. Choose **OAuth** (press Enter).
 2. Open the link that appears. If it isn't clickable, select the URL, copy it, and paste it into your browser.
@@ -254,7 +257,7 @@ cat > ~/.gemini/antigravity-cli/mcp_config.json << EOF
 EOF
 ```
 
-Start `agy` and type `/find lions`. Antigravity CLI turns each MCP prompt into a slash command. Expected answer:
+Go back to your home folder (`cd ~`), start `agy`, and type `/find lions`. Antigravity CLI turns each MCP prompt into a slash command. Expected answer:
 
 ```text
 Lions can be found in The Big Cat Plains on the Savannah Heights.
