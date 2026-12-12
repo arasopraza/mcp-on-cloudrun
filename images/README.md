@@ -13,5 +13,6 @@ Screenshots referenced by the main README. Use these file names:
 | 08-logs.png | `logs read` output with the three log lines |
 | 09-find-default.png | `/find lions` with the default model |
 | 10-find-flash.png | `/find lions` with gemini-3.5-flash |
+| qr-repo.png | QR code to this repository, used on the slides |
 
 Before committing, blur ID tokens, project IDs and numbers (they appear in the service URL), and email addresses.
